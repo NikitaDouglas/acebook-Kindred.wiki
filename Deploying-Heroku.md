@@ -8,4 +8,11 @@ We ran into an error when trying to open our app in the browser using the `herok
 
 We used the `heroku logs` command to view our logs and try to ascertain what went wrong - we saw this entry in our logs: **ActionController::RoutingError (No route matches [GET] “/about”)**
 
+https://stackoverflow.com/questions/14593538/make-heroku-run-non-master-git-branch
+
+Things we learnt:
+
+- Heroku will only ever open the Master branch
+- When you git push Heroku master it will only push your master branch you have to specify a local one if that's what you want to use"
+
 
