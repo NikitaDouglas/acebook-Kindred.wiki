@@ -9,6 +9,7 @@ We ran into an error when trying to open our app in the browser using the `herok
 We used the `heroku logs` command to view our logs and try to ascertain what went wrong - we saw this entry in our logs: **ActionController::RoutingError (No route matches [GET] “/about”)**
 
 https://stackoverflow.com/questions/14593538/make-heroku-run-non-master-git-branch
+https://stackoverflow.com/questions/21947406/git-push-heroku-master-says-everything-up-to-date-but-the-app-is-not-current
 
 Things we learnt:
 
