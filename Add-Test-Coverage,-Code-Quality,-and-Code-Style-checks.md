@@ -1,9 +1,19 @@
 This page lists the actions we took to set all the testing frameworks, code quality gems and style checks for Kindred linked to this Git Issue: [GitHub Issue #2](Test Coverage, Code Quality, Code Style).
 
-##Learnt:
+## Learnt:
 
-- Gems for testings need to be in :test, :development but also just :test group. Gems used globally should be outside these groups eg. rails, pg
+- Gems for testings need to be in the :test, :development group but also just :test group. 
+- Gems used globally should be outside these groups:
 
+```
+gem 'rails', '~> 5.1.1'
+# Use postgresql as the database for Active Record
+gem 'pg'
+# Use Puma as the app server
+gem 'puma', '~> 3.7'
+# Use SCSS for stylesheets
+gem 'sass-rails', '~> 5.0'
+```
 ```
 group :development, :test do
   gem 'byebug', platforms: %i[mri mingw x64_mingw]
@@ -30,9 +40,28 @@ CodeClimate gives an overview of all your tests and snippets. Repo owner needs t
 > https://codeclimate.com/github/NikitaDouglas/acebook-Kindred
 
 ### Rubocop
-create 
+- Create `rubocop.yml` in top level of project directory. Add the following at top of file to stop:  
+```
+Documentation:
+    Enabled: false
+```
+Run these following order to see offences, -x auto corrects all linting and justification, -a autocorrects all.
+Errors need to be 0 to get travis to deploy!
+```
+rubocop
+rubocop -x
+rubocop -a
+```
 
 ### SimpleCov
+- the following files have been excluded from simpleCov test coverage stats in the spec_helper.rb to achieve 100% coverage. If we make any modifications to the files we will need to add them back in.
+
+```
+app/jobs/application_job.rb 
+app/mailers/application_mailer.rb 
+app/channels/application_cable/connection.rb
+app/channels/application_cable/channel.rb
+```
 
 
 
