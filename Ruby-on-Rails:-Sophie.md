@@ -13,13 +13,14 @@
 - Don't underestimate the importance of structured self-led learning
 - Rest and time away from code make you a better dev
 
-### Workflow:
+### Git Workflow
 *Set up workflow on a new ticket:*
 1. Trello add number to ticket #3
 2. Open issue with same name as ticket (#no self populates)
 3. Link github issue to trello ticket
 4. Create new branch with name of ticket/issue
-5. Wwitch into branch locally and GO!
+5. Switch into branch locally and GO!
+6. Commit and push regularly with detailed explanations
 
 ### Rails
  - Understand the rails directory setup first before you run any commands or write any code! Here is my guide:
@@ -27,10 +28,10 @@
 ![The rails framework directory structure](https://github.com/NikitaDouglas/acebook-Kindred/blob/master/wiki/SophieRailsDirectorySetup.png)
 
 - Gems 
- - Devise see my write up [here](url)
+  - Devise see my write up [here](url)
 
 - Useful commands:
- - Start server from root using `rails server` and visit  `localhost:3000`
- - Run `rails generate <something> Name` builds directory for you.
+   - Start server from root using `rails server` and visit  `localhost:3000`
+   - Run `rails generate <something> Name` builds directory for you.
 
 ### Ruby
