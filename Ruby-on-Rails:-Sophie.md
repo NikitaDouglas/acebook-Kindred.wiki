@@ -4,15 +4,14 @@
 ## Learnt:
 
 ### Process
-- working in an agile team is AWESOME!
-- Trello: my bestmate 
-- learning to use git processes properly takes some practice but is invaluable to a well organised team, dry code, rigorous code review, merging and ironing out bugs with travis so you can deploy with (relatively) little pain.
-- don't underestimate my less friendly but v.important mate: travis
-- tests as always are your friends. TDD but spike too
-- mobbing is tiring but rewarding
-- don't underestimate the importance of structured self-led learning
-- rest and time away from code make you a better dev
-
+- Working in an agile team is AWESOME!
+- Trello: always my mate now my best mate 
+- Learning to use git processes properly takes some practice but is invaluable to a well organised team, dry code, rigorous code review, merging and ironing out bugs with travis so you can deploy with (relatively) little pain.
+- Don't underestimate my less friendly but v.important mate: travis
+- Tests as always are your friends. TDD but spike too
+- Mobbing is tiring but rewarding
+- Don't underestimate the importance of structured self-led learning
+- Rest and time away from code make you a better dev
 
 ### Workflow:
 *Set up workflow on a new ticket:*
@@ -33,5 +32,3 @@
  - run `rails generate <something> Name` builds directory for you.
 
 ### Ruby
-
-
