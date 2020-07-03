@@ -1,8 +1,13 @@
-## Learnt
+This page lists the actions we took to install and use the gem 'devise' to automate user authentication in our Kindred Acebook user sign up process.
 
-**Importance:** High
+For the official devise documentation [click here](https://github.com/heartcombo/devise#getting-started)
 
-**Acceptance Criteria**
+## Still to close out:
+- production env, :host port integration with heroku 
+- interaction with travis
+- test database/env
+
+## Learnt:
 
 When a user hasn't signed up and visits the index of the application:
 
@@ -12,8 +17,9 @@ When a user hasn't signed up and visits the index of the application:
 - they can only enter passwords between 6-10 characters, otherwise they see helpful information to indicate why the password was not valid
 - When they submit their details, they are logged in and redirected to their posts page with a message saying they were successful signing up
 
-## Notes on setting up devise gem for authentication:
-- https://github.com/heartcombo/devise#getting-started
+## Setting up devise gem:
+
+- 
  - *Follow steps and then will see the below in terminal:*
 
  1.  Ensure you have defined default url options in your environments files. Here
@@ -46,3 +52,9 @@ When a user hasn't signed up and visits the index of the application:
        rails g devise:views
        
      * Not required *
+
+### Subheading
+- Create `rubocop.yml` in top level of project directory. Add the following at top of file to stop:  
+
+
+
