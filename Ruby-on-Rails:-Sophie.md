@@ -28,7 +28,7 @@
 ![The rails framework directory structure](https://github.com/NikitaDouglas/acebook-Kindred/blob/master/wiki/SophieRailsDirectorySetup.png)
 
 - Gems 
-  - Devise see my write up [here](url)
+  - Devise see my write up on how to set up user authentication [here](https://github.com/NikitaDouglas/acebook-Kindred/wiki/Rails-User-Authentication-using-Devise)
 
 - Useful commands:
    - Start server from root using `rails server` and visit  `localhost:3000`
