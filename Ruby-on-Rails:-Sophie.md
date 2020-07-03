@@ -22,13 +22,15 @@
 5. Wwitch into branch locally and GO!
 
 ### Rails
- - Understanding the rails directory setup first before you run any commands or write any code! Here is my guide.
+ - Understand the rails directory setup first before you run any commands or write any code! Here is my guide:
 
 ![The rails framework directory structure](https://github.com/NikitaDouglas/acebook-Kindred/blob/master/wiki/SophieRailsDirectorySetup.png)
 
-- gems 
-- useful commands:
+- Gems 
+ - Devise see my write up [here](url)
+
+- Useful commands:
  - Start server from root using `rails server` and visit  `localhost:3000`
- - run `rails generate <something> Name` builds directory for you.
+ - Run `rails generate <something> Name` builds directory for you.
 
 ### Ruby
