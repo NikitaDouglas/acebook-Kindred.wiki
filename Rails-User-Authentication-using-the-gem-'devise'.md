@@ -1,8 +1,9 @@
-This page lists the actions we took to install and use the gem 'devise' to automate user authentication in our Kindred Acebook user sign up process.
+*This page lists the actions we took to install and use the gem 'devise' to automate user authentication in our Kindred Acebook user sign up process.*
 
-For the official devise documentation [click here](https://github.com/heartcombo/devise)
+- For the official devise documentation [click here!](https://github.com/heartcombo/devise)
 
-## Learnt:
+
+# Ticket requirements:
 
 When a user hasn't signed up and visits the index of the application:
 
@@ -12,9 +13,30 @@ When a user hasn't signed up and visits the index of the application:
 - they can only enter passwords between 6-10 characters, otherwise they see helpful information to indicate why the password was not valid
 - When they submit their details, they are logged in and redirected to their posts page with a message saying they were successful signing up
 
-## Setting up devise gem:
+# Learnt:
 
-1. Visit the [getting started](https://github.com/heartcombo/devise#getting-started) section of documentation and follow steps to bundle install gem. When you see the following stop and do as follows:
+- Devise
+ - location of gem in gemfile should be .....
+ - location of `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }` should be ....
+
+
+## Gem setup:
+- Visit the [getting started](https://github.com/heartcombo/devise#getting-started) and follow the steps, also summarised below;
+
+Add `gem 'devise'` to your gemfile in a global position
+
+Then run `bundle install`
+
+Next, you need to run the generator:
+```
+$ rails generate devise:install
+```
+At this point, a number of instructions will appear in the console. Among these instructions, you'll need to set up the default URL options for the Devise mailer in each environment. Here is a possible configuration for config/environments/development.rb:
+```
+config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }
+```
+
+Instructions as result of running `$ rails generate devise:install` you should see the following message in terminal:
 ```
  - *Follow steps and then will see the below in terminal:*
 
