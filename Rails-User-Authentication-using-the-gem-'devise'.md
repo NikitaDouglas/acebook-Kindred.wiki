@@ -1,7 +1,6 @@
-*This page lists the actions we took to install and use the gem 'devise' to automate user authentication in our Kindred Acebook user sign up process.*
+*This page lists the actions we took to install and use the gem 'devise' to implement the user authentication in our Kindred Acebook*
 
 - For the official devise documentation [click here!](https://github.com/heartcombo/devise)
-
 
 # Ticket requirements:
 
@@ -18,7 +17,6 @@ When a user hasn't signed up and visits the index of the application:
 - Devise
  - location of gem in gemfile should be .....
  - location of `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }` should be ....
-
 
 ## Gem setup:
 - Visit the [getting started](https://github.com/heartcombo/devise#getting-started) and follow the steps, also summarised below;
