@@ -1,11 +1,6 @@
 This page lists the actions we took to install and use the gem 'devise' to automate user authentication in our Kindred Acebook user sign up process.
 
-For the official devise documentation [click here](https://github.com/heartcombo/devise#getting-started)
-
-## Still to close out:
-- production env, :host port integration with heroku 
-- interaction with travis
-- test database/env
+For the official devise documentation [click here](https://github.com/heartcombo/devise)
 
 ## Learnt:
 
@@ -19,7 +14,8 @@ When a user hasn't signed up and visits the index of the application:
 
 ## Setting up devise gem:
 
-- 
+1. Visit the [getting started](https://github.com/heartcombo/devise#getting-started) section of documentation and follow steps to bundle install gem. When you see the following stop and do as follows:
+```
  - *Follow steps and then will see the below in terminal:*
 
  1.  Ensure you have defined default url options in your environments files. Here
@@ -50,11 +46,11 @@ When a user hasn't signed up and visits the index of the application:
  4. You can copy Devise views (for customization) to your app by running:
 
        rails g devise:views
-       
-     * Not required *
+```
 
-### Subheading
-- Create `rubocop.yml` in top level of project directory. Add the following at top of file to stop:  
-
+### Still to close out:
+- production env, :host port integration with heroku 
+- interaction with travis
+- test database/env
 
 
