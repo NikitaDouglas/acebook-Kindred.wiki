@@ -1,10 +1,18 @@
 # Welcome to the acebook-Kindred wiki!
 
-built by link to git profiles: 
+### Built by: 
+- [Nikita Douglas](https://github.com/NikitaDouglas?tab=repositories)
+- [Sophie Worsnop](https://github.com/sophiewo?tab=repositories)
+- [Tim Bishop](https://github.com/_________?tab=repositories)
+- [Victor Vallet](https://github.com/_________?tab=repositories)
 
-### Here are our learnings gleaned from our two-week Acebook project. 
+## Here are our learnings gleaned from the two-week Acebook project while at Makers Academy (May 2020 cohort).
 
-Below you can find pages detailing our process, implementation and deployment:
+You will find pages relating to our process, implementation and deployment of the app as well as reflections on working in a team).
+ 
+Use the *pages navigation pane to the right* for individual wiki pages outlining each element of our process.
 
-<links to pages:>
+Visit our app at: [Kindred Acebook](url)
+
+
 
