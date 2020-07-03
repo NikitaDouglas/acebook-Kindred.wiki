@@ -19,7 +19,7 @@ When a user hasn't signed up and visits the index of the application:
  - location of `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }` should be ....
 
 ## Gem setup:
-- Visit the [getting started](https://github.com/heartcombo/devise#getting-started) and follow the steps, also summarised below;
+Visit the [getting started](https://github.com/heartcombo/devise#getting-started) and follow the steps, also summarised below;
 
 Add `gem 'devise'` to your gemfile in a global position
 
