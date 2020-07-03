@@ -14,7 +14,7 @@
 - rest and time away from code make you a better dev
 
 
-## Workflow:
+### Workflow:
 *Set up workflow on a new ticket:*
 1. Trello add number to ticket #3
 2. Open issue with same name as ticket (#no self populates)
@@ -22,7 +22,7 @@
 4. Create new branch with name of ticket/issue
 5. Wwitch into branch locally and GO!
 
-# Rails
+### Rails
  - Understanding the rails directory setup first before you run any commands or write any code! Here is my guide.
 
 ![The rails framework directory structure](https://github.com/NikitaDouglas/acebook-Kindred/blob/master/wiki/SophieRailsDirectorySetup.png)
@@ -32,6 +32,6 @@
  - Start server from root using `rails server` and visit  `localhost:3000`
  - run `rails generate <something> Name` builds directory for you.
 
-# Ruby
+### Ruby
 
 
