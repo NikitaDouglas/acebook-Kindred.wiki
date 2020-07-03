@@ -1,5 +1,10 @@
 # Welcome to the acebook-Kindred wiki!
 
-This is a place where we will put the learnings we glean from our two-week Acebook project. 
+built by link to git profiles: 
 
+### Here are our learnings gleaned from our two-week Acebook project. 
+
+Below you can find pages detailing our process, implementation and deployment:
+
+<links to pages:>
 
