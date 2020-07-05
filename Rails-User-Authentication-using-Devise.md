@@ -67,6 +67,12 @@ Instructions as result of running `$ rails generate devise:install` you should s
 
        rails g devise:views
 ```
+You then want to create the model for devise, this should be the User class in this instance. Run `rails generate devise User`
+
+Then `rails db:migrate` to update the database
+
+
+------
 
 ### Still to close out:
 - production env, :host port integration with heroku 
