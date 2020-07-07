@@ -78,6 +78,6 @@ Run `rake db:migrate db:test:prepare` instead to make sure the test database is 
 ### Still to close out:
 - production env, :host port integration with heroku 
 - interaction with travis
-- ~~test database/env
+- ~~test database/env~~
 
 
