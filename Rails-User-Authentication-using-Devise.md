@@ -73,6 +73,26 @@ Then `rails db:migrate` to update the database
 
 Run `rake db:migrate db:test:prepare` to make sure the test database is also updated
 
+Then add the following bloack of code within the ApplicationController at `application_controller.rb` 
+```
+  protect_from_forgery with: :exception
+
+  before_action :authenticate_user!
+
+  protected
+
+  def after_sign_in_path_for(_resource)
+    # return the path based on resource
+    '/posts'
+  end
+
+  def destroy_user_session_path; end
+```
+
+This does several things...
+1. Makes sure user's passwords are securely encrypted
+2. Makes sure only signed in and authenticated users can perform any of the other actions listed in any other controllers
+3. After signing in (which occurs automatically upon sign-up) the user is automatically redirected to '/posts'
 
 ------
 
