@@ -70,6 +70,7 @@ Instructions as result of running `$ rails generate devise:install` you should s
 You then want to create the model for devise, this should be the User class in this instance. Run `rails generate devise User`
 
 Then `rails db:migrate` to update the database
+Run `rake db:migrate db:test:prepare` instead to make sure the test database is also updated
 
 
 ------
@@ -77,6 +78,6 @@ Then `rails db:migrate` to update the database
 ### Still to close out:
 - production env, :host port integration with heroku 
 - interaction with travis
-- test database/env
+- ~~test database/env
 
 
