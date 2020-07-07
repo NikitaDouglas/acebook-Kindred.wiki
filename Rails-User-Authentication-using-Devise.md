@@ -71,7 +71,7 @@ You then want to create the model for devise, this should be the User class in t
 
 Then `rails db:migrate` to update the database
 
-Run `rake db:migrate db:test:prepare` instead to make sure the test database is also updated
+Run `rake db:migrate db:test:prepare` to make sure the test database is also updated
 
 
 ------
