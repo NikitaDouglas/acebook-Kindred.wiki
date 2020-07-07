@@ -5,8 +5,8 @@
 ### Built by: 
 - [Nikita Douglas](https://github.com/NikitaDouglas?tab=repositories)
 - [Sophie Worsnop](https://github.com/sophiewo?tab=repositories)
-- [Tim Bishop](https://github.com/_________?tab=repositories)
-- [Victor Vallet](https://github.com/_________?tab=repositories)
+- [Tim Bishop](https://github.com/TimCPB?tab=repositories)
+- [Victor Vallet](https://github.com/victorvallet?tab=repositories)
 
 ### Contents:
  
