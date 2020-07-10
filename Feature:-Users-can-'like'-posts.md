@@ -15,8 +15,6 @@ A signed in user can:
 ### Resources used:
 The steps taken were primarily based around [this guide](https://dominicmliddell.com/guides/liking-posts-functionality-from-scratch-in-rails-5): . Some extra elements needed to be fleshed out (such as a `likes` method in the post module) and other small alterations were made, detailed below
 
-## Learnt:
-
 ## Guide:
 
 Run `rails g model Like user_id:integer post_id:integer` to create the Like model with associated migrations file containing instructions for a Likes table with user_id and post_id columns
