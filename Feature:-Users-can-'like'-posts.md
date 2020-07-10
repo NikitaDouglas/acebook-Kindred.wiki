@@ -13,7 +13,7 @@ A signed in user can:
 - the browser should not refresh when liking posts - this feature could be added by adding in a JavaScript response to the #create and #destroy actions in the guide beow
 
 ### Resources used:
-The steps taken were primarily based around [this guide](https://dominicmliddell.com/guides/liking-posts-functionality-from-scratch-in-rails-5): . Some extra elements needed to be fleshed out (such as a `likes` method in the post module) and other small alterations were made, detailed below
+The steps taken were primarily based around [this guide](https://dominicmliddell.com/guides/liking-posts-functionality-from-scratch-in-rails-5). Some extra elements needed to be fleshed out (such as a `likes` method in the post module) and other small alterations were made, detailed below:
 
 ## Guide:
 
